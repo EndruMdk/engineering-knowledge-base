@@ -7,3 +7,4 @@ venv/
 Thumbs.db
 *.tmp
 *.log
+*.exe

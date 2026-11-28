@@ -76,7 +76,7 @@ The intended rhythm is one topic per week: define the questions, study trustwort
 | 041 | [CPU Cache Hierarchy](./05-cpu-architecture/041-cpu-cache-hierarchy/) | CPU Architecture | Not Started |
 | 042 | [Branch Prediction](./05-cpu-architecture/042-branch-prediction/) | CPU Architecture | Not Started |
 | 043 | [Out-of-Order Execution](./05-cpu-architecture/043-out-of-order-execution/) | CPU Architecture | Not Started |
-| 044 | [False Sharing](./05-cpu-architecture/044-false-sharing/) | CPU Architecture | Not Started |
+| 044 | [False Sharing](./05-cpu-architecture/044-false-sharing/) | CPU Architecture | Experimented |
 | 045 | [Memory Prefetching](./05-cpu-architecture/045-memory-prefetching/) | CPU Architecture | Not Started |
 | 046 | [TLB and Virtual Memory Translation](./05-cpu-architecture/046-tlb-and-virtual-memory-translation/) | CPU Architecture | Not Started |
 | 047 | [SIMD and Auto-Vectorization](./05-cpu-architecture/047-simd-and-auto-vectorization/) | CPU Architecture | Not Started |

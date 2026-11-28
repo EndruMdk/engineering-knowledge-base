@@ -1,0 +1,13 @@
+Iterations per thread: 10000000
+
+1. Packed counters (same cache line)
+Cache line indices: 9563602923, 9563602923
+Counters: 10000000, 10000000
+Time: 255.078 ms
+
+2. Split counters (different cache lines)
+Cache line indices: 9563602921, 9563602922
+Counters: 10000000, 10000000
+Time: 66.406 ms
+
+Packed time / split time: 3.841x
